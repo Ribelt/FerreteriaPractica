@@ -15,8 +15,6 @@ namespace FerreteriaCristina.Services
 
             using var transaccion = conn.BeginTransaction();
 
-
-
             try
             {
                 //Obtener producto
